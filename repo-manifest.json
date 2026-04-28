@@ -1,0 +1,126 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Rolls\u2011Royce \u2013 See It Early: Improving Delivery Confidence",
+      "challenge_description": "This challenge, presented by Rolls\u2011Royce, focuses on helping teams spot delivery problems earlier, before tasks begin to slip. Using synthetic delivery datasets, participants are asked to build simple, practical tools\u2014such as dashboards, rules or lightweight models\u2014that make it easier to see which tasks are at risk, how planning and delivery behaviours differ across programmes and work centres, and what actions could protect committed work and reduce pressure. The emphasis is on clarity, early warning and decision support rather than complex technical solutions.",
+      "challenge_slug": "challenge6",
+      "team_name": "AI Delivery Recommender",
+      "team_slug": "b",
+      "name": "hack27-ai-delivery-recommender",
+      "child_repo_path": "submissions/hack27-challenge6-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-ai-delivery-recommender.git",
+      "description": "AI Delivery Recommender combined delivery analytics with simple AI\u2011driven recommendations to help teams see delivery risk early and understand what actions could reduce slippage. Their solution pairs a Power BI dashboard with a lightweight recommendation model to translate delivery signals into practical guidance.",
+      "key_outcomes": "Improves proactive decision\u2011making by highlighting at\u2011risk tasks and suggesting corrective actions earlier, reducing late recovery effort and improving confidence in delivery commitments.",
+      "important_files": [
+        {
+          "path": "Hack27_Team 6B.pbix",
+          "purpose": "Power BI dashboard visualising delivery risk, planning behaviour and work centre performance."
+        },
+        {
+          "path": "AI_Recommendation_Modelling.xlsx",
+          "purpose": "Spreadsheet model exploring AI\u2011driven recommendations based on delivery risk signals."
+        },
+        {
+          "path": "Pitch_Group6B.pptx",
+          "purpose": "Pitch deck explaining the problem, approach and value of the AI recommendation concept."
+        },
+        {
+          "path": "Group 6b Video.mp4",
+          "purpose": "Recorded walkthrough of the solution and key insights."
+        }
+      ],
+      "required_fields": {
+        "summary": "A dashboard\u2011led solution that combines early delivery risk indicators with simple AI recommendations.",
+        "problem": "Teams often lack clear guidance on what to do when early signs of delivery slippage appear.",
+        "approach": "Analyse synthetic delivery data, surface risk visually, and apply simple models to recommend mitigating actions.",
+        "deliverables": "Power BI dashboard, recommendation model, pitch deck and recorded demo."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge6",
+        "power-bi",
+        "excel",
+        "data-analytics",
+        "rule-based-models",
+        "delivery-confidence",
+        "early-warning",
+        "dashboards",
+        "ai-recommendations",
+        "decision-support"
+      ],
+      "technologies": [
+        "Power BI",
+        "Excel",
+        "data-analytics",
+        "rule-based-models"
+      ],
+      "members": []
+    }
+  ]
+}
